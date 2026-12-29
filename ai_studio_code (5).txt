@@ -1,0 +1,16 @@
+MedBillOffline/
+├── .github/workflows/build-apk.yml
+├── gradle/wrapper/gradle-wrapper.properties
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+├── README.txt
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── assets/index.html
+        ├── java/com/medbill/offline/MainActivity.kt
+        └── res/
+            ├── drawable/ic_launcher.xml
+            └── values/strings.xml
